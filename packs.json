@@ -5,13 +5,6 @@
   },
   "packs": [
     {
-      "id": "mobs2",
-      "name": "MOBS 2.0",
-      "manifest": "packs/mobs2/manifest.json",
-      "version": 1,
-      "description": "Mobs nuevos y minijuegos de HarCold (Fabric 26.3)."
-    },
-    {
       "id": "grinch",
       "name": "GRINCH MALDITO",
       "manifest": "packs/grinch/manifest.json",
