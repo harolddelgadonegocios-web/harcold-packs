@@ -1,0 +1,22 @@
+{
+  "launcher": {
+    "version": "1.0.0",
+    "download": "https://github.com/harolddelgadonegocios-web/harcold-packs/raw/main/launcher/HarCold-Launcher.zip"
+  },
+  "packs": [
+    {
+      "id": "mobs2",
+      "name": "MOBS 2.0",
+      "manifest": "packs/mobs2/manifest.json",
+      "version": 1,
+      "description": "Mobs nuevos y minijuegos de HarCold (Fabric 26.3)."
+    },
+    {
+      "id": "grinch",
+      "name": "GRINCH MALDITO",
+      "manifest": "packs/grinch/manifest.json",
+      "version": 1,
+      "description": "El Grinch Maldito: mod navideño multijugador (Fabric 26.3)."
+    }
+  ]
+}
