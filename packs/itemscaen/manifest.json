@@ -1,0 +1,34 @@
+{
+  "id" : "itemscaen",
+  "name" : "ITEMS CAEN DEL CIELO",
+  "version" : 2,
+  "minecraft" : "26.3",
+  "loader" : {
+    "type" : "fabric",
+    "version" : "0.20.1"
+  },
+  "memory" : "4G",
+  "files" : [
+    {
+      "path" : "mods/e4mc-fabric-6.2.3-modern.jar",
+      "url" : "https://cdn.modrinth.com/data/qANg5Jrr/versions/RNDvrMAd/e4mc-fabric-6.2.3-modern.jar",
+      "sha1" : "78a4feb50b8cb67a80ca172a56e85c9cd79d9fbb",
+      "sha512" : "4e5dac0458cd533346d7a9572582a19f2f775371027ff0bfe445e025c2fa16ce22d9da924e73f64806373f82257e32b0e264cb0c29feaaa40fb03b6ff2cae8c9",
+      "size" : 663905
+    },
+    {
+      "path" : "mods/fabric-api-0.168.0-26.3.jar",
+      "url" : "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
+      "sha1" : "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+      "sha512" : "5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21",
+      "size" : 1875408
+    },
+    {
+      "path" : "mods/itemscaen-1.0.0.jar",
+      "url" : "mods/itemscaen-1.0.0.jar",
+      "sha1" : "5d5c93123b340660077b87569b476a4324fb8e0e",
+      "sha512" : "b30451344b3789dd8cf6a386596f06030e3dce0e831f975c660ded805d6c8b76ec18a616de5b8c92e78e906d8c514485049b9656b17f9f9b4de3dc6d9778145f",
+      "size" : 42152
+    }
+  ]
+}
