@@ -1,9 +1,9 @@
 {
   "launcher": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "download": "https://github.com/harolddelgadonegocios-web/harcold-packs/raw/main/launcher/HarCold-Launcher.zip",
-    "sha256": "e7133d10ac2c92ed57d36a0e39d6e274229a74c67b5706f5bd1f80e30560f57d",
-    "size": 27755634
+    "sha256": "74a42b731219120b911a9843b054c1b9ed6305747ca2d033f40d779382b4d230",
+    "size": 27764299
   },
   "packs": [
     {
