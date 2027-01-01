@@ -1,7 +1,7 @@
 {
   "id" : "churrobear",
   "name" : "CHURRO BEAR",
-  "version" : 2,
+  "version" : 3,
   "minecraft" : "26.3",
   "loader" : {
     "type" : "fabric",
@@ -12,9 +12,9 @@
     {
       "path" : "mods/churrobear-1.0.0.jar",
       "url" : "mods/churrobear-1.0.0.jar",
-      "sha1" : "bef8b010da98a493bf6e48c9fb488879db9e45af",
-      "sha512" : "c955490734194cee39065aa3a6c1c1f779024bebc275e52d812050bb69339eeac06c0f9ab0d5ed4518c6de357b931736103e269dce08dddbea91251eed6527bf",
-      "size" : 10736951
+      "sha1" : "e10640b56c6754b842abfbb4c10ef76888c69b56",
+      "sha512" : "793f002d20c346c5f86768a0d71f3033cb77d4303c6391e48ca6d3be1618dbf1332e20baed0f41dd92937a878c69ce3fd840d6b58919520c68f9df359657b50b",
+      "size" : 10739720
     },
     {
       "path" : "mods/e4mc-fabric-6.2.3-modern.jar",
