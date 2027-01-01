@@ -1,0 +1,41 @@
+{
+  "id" : "churrobear",
+  "name" : "CHURRO BEAR",
+  "version" : 1,
+  "minecraft" : "26.3",
+  "loader" : {
+    "type" : "fabric",
+    "version" : "0.20.1"
+  },
+  "memory" : "4G",
+  "files" : [
+    {
+      "path" : "mods/churrobear-1.0.0.jar",
+      "url" : "mods/churrobear-1.0.0.jar",
+      "sha1" : "0b06e1d64bc581470584cebf58a706688229f3b4",
+      "sha512" : "66fcf000018557ca0d7ff16dfdda7c4d15d97aa2b6add70c3125668b419c36ad545325e460177f3736c606a1169fa67976da90037aeb6132d3b39ab59dd72f1e",
+      "size" : 10749114
+    },
+    {
+      "path" : "mods/e4mc-fabric-6.2.3-modern.jar",
+      "url" : "https://cdn.modrinth.com/data/qANg5Jrr/versions/RNDvrMAd/e4mc-fabric-6.2.3-modern.jar",
+      "sha1" : "78a4feb50b8cb67a80ca172a56e85c9cd79d9fbb",
+      "sha512" : "4e5dac0458cd533346d7a9572582a19f2f775371027ff0bfe445e025c2fa16ce22d9da924e73f64806373f82257e32b0e264cb0c29feaaa40fb03b6ff2cae8c9",
+      "size" : 663905
+    },
+    {
+      "path" : "mods/fabric-api-0.168.0-26.3.jar",
+      "url" : "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
+      "sha1" : "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+      "sha512" : "5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21",
+      "size" : 1875408
+    },
+    {
+      "path" : "mods/geckolib-fabric-26.3-5.5.7.jar",
+      "url" : "https://cdn.modrinth.com/data/8BmcQJ2H/versions/kSxHvs99/geckolib-fabric-26.3-5.5.7.jar",
+      "sha1" : "064ad66ea62bcf3fd0e89a719843b1a06c81925c",
+      "sha512" : "c7c89bd6c5f2801ef1575e2e1212202f5a3eff480d73503beff12b1d60dfb751112fccf36e36c243b26b6b492261cef12d8b2c1a92a734bb0b621daa8c158fc5",
+      "size" : 1191230
+    }
+  ]
+}

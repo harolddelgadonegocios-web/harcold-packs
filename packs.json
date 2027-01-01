@@ -1,24 +1,31 @@
 {
-  "launcher": {
-    "version": "1.4.1",
-    "download": "https://github.com/harolddelgadonegocios-web/harcold-packs/raw/main/launcher/HarCold-Launcher.zip",
-    "sha256": "74a42b731219120b911a9843b054c1b9ed6305747ca2d033f40d779382b4d230",
-    "size": 27764299
+  "launcher" : {
+    "version" : "1.4.1",
+    "download" : "https://github.com/harolddelgadonegocios-web/harcold-packs/raw/main/launcher/HarCold-Launcher.zip",
+    "sha256" : "74a42b731219120b911a9843b054c1b9ed6305747ca2d033f40d779382b4d230",
+    "size" : 27764299
   },
-  "packs": [
+  "packs" : [
     {
-      "id": "grinch",
-      "name": "GRINCH MALDITO",
-      "manifest": "packs/grinch/manifest.json",
-      "version": 1,
-      "description": "El Grinch Maldito: mod navideño multijugador (Fabric 26.3)."
+      "id" : "grinch",
+      "name" : "GRINCH MALDITO",
+      "manifest" : "packs/grinch/manifest.json",
+      "version" : 1,
+      "description" : "El Grinch Maldito: mod navideño multijugador (Fabric 26.3)."
     },
     {
-      "id": "itemscaen",
-      "name": "ITEMS CAEN DEL CIELO",
-      "manifest": "packs/itemscaen/manifest.json",
-      "version": 2,
-      "description": "Items Caen del Cielo: coliseo, caen items y todos contra todos (Fabric 26.3)."
+      "id" : "itemscaen",
+      "name" : "ITEMS CAEN DEL CIELO",
+      "manifest" : "packs/itemscaen/manifest.json",
+      "version" : 2,
+      "description" : "Items Caen del Cielo: coliseo, caen items y todos contra todos (Fabric 26.3)."
+    },
+    {
+      "id" : "churrobear",
+      "name" : "CHURRO BEAR",
+      "manifest" : "packs/churrobear/manifest.json",
+      "version" : 1,
+      "description" : "Churro Bear: historia cooperativa de 15 minutos con mapa, misiones y voz (Fabric 26.3)."
     }
   ]
 }
