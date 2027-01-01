@@ -24,7 +24,7 @@
       "id" : "churrobear",
       "name" : "CHURRO BEAR",
       "manifest" : "packs/churrobear/manifest.json",
-      "version" : 1,
+      "version" : 2,
       "description" : "Churro Bear: historia cooperativa de 15 minutos con mapa, misiones y voz (Fabric 26.3)."
     }
   ]
